@@ -1,0 +1,14 @@
+{
+  "name": "ai-rubric-assessor",
+  "version": "1.0.0",
+  "description": "Lille AI-drevet backend til vejledende vurdering af opgavetekster ud fra en rubric.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
